@@ -1,101 +1,101 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Golang Malaysia</title>
-    <link>https://golang.my/tags/</link>
+    <link>http://localhost:1313/tags/</link>
     <description>Recent content in Tags on Golang Malaysia</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>Copyleft 2017 Malaysian Golang User Group</copyright>
+    <copyright>Copyleft 2026 Malaysian Golang User Group</copyright>
     <lastBuildDate>Tue, 23 Aug 2016 19:32:34 +0800</lastBuildDate>
-    <atom:link href="https://golang.my/tags/" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Golang</title>
-      <link>https://golang.my/tags/golang/</link>
+      <link>http://localhost:1313/tags/golang/</link>
       <pubDate>Tue, 23 Aug 2016 19:32:34 +0800</pubDate>
       
-      <guid>https://golang.my/tags/golang/</guid>
+      <guid>http://localhost:1313/tags/golang/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Handler</title>
-      <link>https://golang.my/tags/handler/</link>
+      <link>http://localhost:1313/tags/handler/</link>
       <pubDate>Tue, 23 Aug 2016 19:32:34 +0800</pubDate>
       
-      <guid>https://golang.my/tags/handler/</guid>
+      <guid>http://localhost:1313/tags/handler/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Net/Http</title>
-      <link>https://golang.my/tags/net/http/</link>
+      <link>http://localhost:1313/tags/net/http/</link>
       <pubDate>Tue, 23 Aug 2016 19:32:34 +0800</pubDate>
       
-      <guid>https://golang.my/tags/net/http/</guid>
+      <guid>http://localhost:1313/tags/net/http/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Roundrobin</title>
-      <link>https://golang.my/tags/roundrobin/</link>
+      <link>http://localhost:1313/tags/roundrobin/</link>
       <pubDate>Tue, 23 Aug 2016 19:32:34 +0800</pubDate>
       
-      <guid>https://golang.my/tags/roundrobin/</guid>
+      <guid>http://localhost:1313/tags/roundrobin/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Channel</title>
-      <link>https://golang.my/tags/channel/</link>
+      <link>http://localhost:1313/tags/channel/</link>
       <pubDate>Sat, 13 Aug 2016 10:42:53 +0800</pubDate>
       
-      <guid>https://golang.my/tags/channel/</guid>
+      <guid>http://localhost:1313/tags/channel/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Fizzbuzz</title>
-      <link>https://golang.my/tags/fizzbuzz/</link>
+      <link>http://localhost:1313/tags/fizzbuzz/</link>
       <pubDate>Sat, 13 Aug 2016 10:42:53 +0800</pubDate>
       
-      <guid>https://golang.my/tags/fizzbuzz/</guid>
+      <guid>http://localhost:1313/tags/fizzbuzz/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Routine</title>
-      <link>https://golang.my/tags/routine/</link>
+      <link>http://localhost:1313/tags/routine/</link>
       <pubDate>Sat, 13 Aug 2016 10:42:53 +0800</pubDate>
       
-      <guid>https://golang.my/tags/routine/</guid>
+      <guid>http://localhost:1313/tags/routine/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Howto</title>
-      <link>https://golang.my/tags/howto/</link>
+      <link>http://localhost:1313/tags/howto/</link>
       <pubDate>Fri, 12 Aug 2016 11:05:39 +0800</pubDate>
       
-      <guid>https://golang.my/tags/howto/</guid>
+      <guid>http://localhost:1313/tags/howto/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Hugo</title>
-      <link>https://golang.my/tags/hugo/</link>
+      <link>http://localhost:1313/tags/hugo/</link>
       <pubDate>Fri, 12 Aug 2016 11:05:39 +0800</pubDate>
       
-      <guid>https://golang.my/tags/hugo/</guid>
+      <guid>http://localhost:1313/tags/hugo/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Tutorial</title>
-      <link>https://golang.my/tags/tutorial/</link>
+      <link>http://localhost:1313/tags/tutorial/</link>
       <pubDate>Fri, 12 Aug 2016 11:05:39 +0800</pubDate>
       
-      <guid>https://golang.my/tags/tutorial/</guid>
+      <guid>http://localhost:1313/tags/tutorial/</guid>
       <description></description>
     </item>
     

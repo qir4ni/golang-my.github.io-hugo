@@ -1,20 +1,20 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Handler on Golang Malaysia</title>
-    <link>https://golang.my/tags/handler/</link>
+    <link>http://localhost:1313/tags/handler/</link>
     <description>Recent content in Handler on Golang Malaysia</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>Copyleft 2017 Malaysian Golang User Group</copyright>
+    <copyright>Copyleft 2026 Malaysian Golang User Group</copyright>
     <lastBuildDate>Tue, 23 Aug 2016 19:32:34 +0800</lastBuildDate>
-    <atom:link href="https://golang.my/tags/handler/" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/handler/" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Easy round robin with net/http</title>
-      <link>https://golang.my/post/http_round_robin/</link>
+      <link>http://localhost:1313/post/http_round_robin/</link>
       <pubDate>Tue, 23 Aug 2016 19:32:34 +0800</pubDate>
       
-      <guid>https://golang.my/post/http_round_robin/</guid>
+      <guid>http://localhost:1313/post/http_round_robin/</guid>
       <description>&lt;p&gt;By &lt;a href=&#34;https://github.com/klrkdekira&#34;&gt;Chee Leong&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
 &lt;p&gt;Golang came bundled with a pretty comprehensive HTTP Standard Library a.k.a &lt;a href=&#34;https://golang.org/pkg/net/http/&#34;&gt;net/http&lt;/a&gt;.&lt;/p&gt;

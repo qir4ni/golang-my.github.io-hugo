@@ -1,20 +1,20 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tutorial on Golang Malaysia</title>
-    <link>https://golang.my/tags/tutorial/</link>
+    <link>http://localhost:1313/tags/tutorial/</link>
     <description>Recent content in Tutorial on Golang Malaysia</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <copyright>Copyleft 2017 Malaysian Golang User Group</copyright>
+    <copyright>Copyleft 2026 Malaysian Golang User Group</copyright>
     <lastBuildDate>Fri, 12 Aug 2016 11:05:39 +0800</lastBuildDate>
-    <atom:link href="https://golang.my/tags/tutorial/" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/tutorial/" rel="self" type="application/rss+xml" />
     
     <item>
       <title>How to contribute</title>
-      <link>https://golang.my/post/contrib-howto/</link>
+      <link>http://localhost:1313/post/contrib-howto/</link>
       <pubDate>Fri, 12 Aug 2016 11:05:39 +0800</pubDate>
       
-      <guid>https://golang.my/post/contrib-howto/</guid>
+      <guid>http://localhost:1313/post/contrib-howto/</guid>
       <description>&lt;p&gt;By &lt;a href=&#34;https://github.com/klrkdekira&#34;&gt;Chee Leong&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id=&#34;installation&#34;&gt;Installation&lt;/h2&gt;
 &lt;ol&gt;
@@ -61,7 +61,7 @@
 &lt;pre&gt;&lt;code&gt; hugo new post/&amp;lt;title&amp;gt;.md
 &lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Hugo supports &lt;a href=&#34;https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet&#34;&gt;Markdown&lt;/a&gt; and also the current theme we&amp;rsquo;re using supports &lt;a href=&#34;https://en.wikibooks.org/wiki/LaTeX/Mathematics&#34;&gt;LaTeX&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;To know more, check &lt;a href=&#34;https://golang.my/post/contrib-howto/#resources&#34;&gt;Resources&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;To know more, check &lt;a href=&#34;http://localhost:1313/post/contrib-howto/#resources&#34;&gt;Resources&lt;/a&gt;.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;After you did all the editing and is satisfied with the results. Commit your changes, push and send us a pull request.
